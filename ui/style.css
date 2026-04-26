@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border: 3px solid teal;
+  border-radius: 10px;
+}
+
+h2, h3 {
+  text-align: center;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: teal;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #006666;
+}
+
+.card {
+  background: #fafafa;
+  padding: 10px;
+  margin-top: 10px;
+  border-left: 4px solid teal;
+}
+
+.delete-btn {
+  margin-top: 5px;
+  background: red;
+}
+#filterOutput {
+  margin-top: 15px;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Feedback Form</h2>
+
+  <form id="feedbackForm">
+    <input id="name" placeholder="Name" required>
+    <input id="email" placeholder="Email" required>
+    <input id="subject" placeholder="Subject" required>
+    <textarea id="message" placeholder="Message"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+
+  <h3>All Feedback</h3>
+  <div id="feedbackList"></div>
+
+  <h3>Filters</h3>
+  <button onclick="showNames()">Names</button>
+  <button onclick="showEmails()">Emails</button>
+  <button onclick="showSubjects()">Subjects</button>
+  <button onclick="showMessages()">Messages</button>
+
+  <div id="filterOutput"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
